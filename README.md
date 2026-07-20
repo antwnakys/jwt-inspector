@@ -1,6 +1,6 @@
 # 🔑 jwt-inspector
 
-![Python](https://img.shields.io/badge/Python-3776AB-?style=flat&logo=python&logoColor=white) ![Tests](https://img.shields.io/badge/tests-12%20passing-brightgreen?style=flat) ![License](https://img.shields.io/badge/license-MIT-green?style=flat) ![Dependencies](https://img.shields.io/badge/dependencies-stdlib%20only-lightgrey?style=flat)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Tests](https://img.shields.io/badge/tests-12%20passing-brightgreen?style=flat) ![License](https://img.shields.io/badge/license-MIT-green?style=flat) ![Dependencies](https://img.shields.io/badge/dependencies-stdlib%20only-lightgrey?style=flat)
 
 A **JSON Web Token (JWT) security analyzer**. It decodes a token, flags the
 classic JWT vulnerabilities, verifies signatures, and can **brute-force weak
